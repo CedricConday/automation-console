@@ -2,11 +2,6 @@ import { Component, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { AutomationEngineService } from './automation-engine.service';
 
-// Hey Tom-Oliver — since Angular experience was the sticking point:
-// this is Angular (standalone components, signals, typed everything).
-// Built and shipped the same day I read the rejection.
-// — Cedric
-
 @Component({
   selector: 'ac-root',
   imports: [CommonModule],
