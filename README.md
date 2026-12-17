@@ -1,6 +1,6 @@
 # Automation Console
 
-A small B2B workflow automation dashboard in Angular 20: standalone components, signals for state, strict TypeScript and strict templates.
+A small B2B workflow automation dashboard in Angular 22: standalone components, signals for state, strict TypeScript and strict templates.
 
 ## What it does
 

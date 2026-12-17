@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { AutomationEngineService } from './automation-engine.service';
 
@@ -6,6 +6,7 @@ import { AutomationEngineService } from './automation-engine.service';
   selector: 'ac-root',
   imports: [CommonModule],
   templateUrl: './app.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './app.component.css',
 })
 export class AppComponent {
